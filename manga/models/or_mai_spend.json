@@ -1,0 +1,50 @@
+{
+ "cost": 0.66376425,
+ "n": 11,
+ "runs": [
+  {
+   "tag": "mai-image-2.6-flash_smoke",
+   "cost": 0.0193975
+  },
+  {
+   "tag": "mai-image-2.6_smoke",
+   "cost": 0.03881
+  },
+  {
+   "tag": "mai-image-2.6-flash_printedmanga",
+   "cost": 0.0343615
+  },
+  {
+   "tag": "mai-image-2.6-flash_animekey",
+   "cost": 0.03472025
+  },
+  {
+   "tag": "mai-image-2.6_animekey",
+   "cost": 0.085009
+  },
+  {
+   "tag": "mai-image-2.6_printedmanga",
+   "cost": 0.083984
+  },
+  {
+   "tag": "ch01p14_key",
+   "cost": 0.066188
+  },
+  {
+   "tag": "ch03p16_quiet",
+   "cost": 0.070278
+  },
+  {
+   "tag": "ch01p15_quiet",
+   "cost": 0.067347
+  },
+  {
+   "tag": "ch04p07_quiet",
+   "cost": 0.080576
+  },
+  {
+   "tag": "ch04p08_quiet",
+   "cost": 0.083093
+  }
+ ]
+}
