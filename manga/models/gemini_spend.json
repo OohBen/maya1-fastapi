@@ -1025,6 +1025,60 @@
     "serviceTier": "standard"
    },
    "cost": 0.100326
+  },
+  {
+   "tag": "ch05p08_eyefix",
+   "usage": {
+    "promptTokenCount": 7543,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 12790,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3063
+     },
+     {
+      "modality": "IMAGE",
+      "tokenCount": 4480
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1680
+     }
+    ],
+    "thoughtsTokenCount": 3567,
+    "serviceTier": "standard"
+   },
+   "cost": 0.088467
+  },
+  {
+   "tag": "ch05p05_eyefix",
+   "usage": {
+    "promptTokenCount": 7598,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 17515,
+    "promptTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 4480
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 3118
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1680
+     }
+    ],
+    "thoughtsTokenCount": 8237,
+    "serviceTier": "standard"
+   },
+   "cost": 0.1235745
   }
  ]
 }

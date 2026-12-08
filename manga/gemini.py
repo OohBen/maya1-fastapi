@@ -61,6 +61,8 @@ EYE = ("EYE STATE IS LOAD-BEARING: wherever the page says a character's visible 
        "ORDINARY ACTIVE THREE-TOMOE SHARINGAN, it is a BLOOD-RED iris, black pupil and THREE black "
        "comma-shaped tomoe evenly spaced — exactly the eye reference image supplied. Never blue, "
        "never grey, never a plain red disc, at every scale. ")
+EYE_PLAIN = ("EYES: on this page no character's eye is a Sharingan. The blond young man's visible left "
+             "eye is plain BLUE with a round black pupil — never red, never any pattern. ")
 ANTI_PALE = ("TWO DIFFERENT MEN ON THIS PAGE HAVE PALE HAIR AND MUST NOT BE FUSED. (1) THE SAGE: old, "
  "big and heavy-set; a HUGE LONG WHITE MANE past his shoulders; TWO RED STRIPES down his cheeks; a "
  "forehead plate with TWO HORNS and the character for OIL; a RED SLEEVELESS HAORI over a GREEN "
@@ -162,7 +164,8 @@ def page_parts(chapter, pid, style=None, pale=False, eye="eye_3tomoe", keyframe=
                       "Sharingan: blood-red iris, black pupil, three black comma tomoe:"))
         parts.append(("image", str(ep)))
     head = ("\n=== HARD CONSTRAINTS (these override anything later) ===\n"
-            + (KEYFRAME if keyframe else "") + BG + (ANTI_PALE if pale else "") + EYE + RTL + LETTER + TAILS + CAST + hoist(desc)
+            + (KEYFRAME if keyframe else "") + BG + (ANTI_PALE if pale else "")
+            + (EYE if re.search(r"Sharingan|tomoe", desc) else EYE_PLAIN) + RTL + LETTER + TAILS + CAST + hoist(desc)
             + "\n")
     lines = re.findall(r'(?:reading|containing only the words|reads?)[:]?\s*"([^"]{1,300})"', body)
     if lines:
