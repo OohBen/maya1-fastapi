@@ -35,6 +35,13 @@ PRICE_OUT_IMAGE = 30.00e-6    # image output
 PRICE_THOUGHT = 7.50e-6       # text and thinking output
 
 SINGLE_STATE = {"sharingan_progression": "eye_3tomoe"}
+# props named in prose that must be bound to a sheet even when the builder forgot to
+PROPS = [
+    (r"\bgunbai\b", "gunbai_v4",
+     "THIS IMAGE IS THE PROP REFERENCE for the war fan (gunbai): a large ROUND dark-purple fan with "
+     "a bandaged handle and a chain. Its face bears an Uzumaki spiral and the Uchiha crest. It is "
+     "ALWAYS this round fan shape — never a guitar, peanut, figure-eight or split shape:"),
+]
 
 RTL = ("READING ORDER IS RIGHT TO LEFT. PANEL 1 is the TOP-RIGHT panel; panel numbers increase "
        "LEFTWARD across each row before dropping a row. Within a row a lower-numbered panel is "
@@ -103,7 +110,18 @@ def page_prompt(chapter, pid):
     return desc, stage, STYLE, refs, quality
 
 
-def page_parts(chapter, pid, style=None, pale=False, eye="eye_3tomoe"):
+# The first blind review called the key-frame renders "clean, polished TV-anime colour… generic and
+# flat, little cinematic lighting" — the style text sat at the very end of the prompt, the same
+# place every other ignored rule had been. This restates its load-bearing half up front.
+KEYFRAME = ("RENDER EVERY PANEL AS A CINEMATIC ANIME KEY FRAME — the single best-animated frame of "
+            "the scene, not ordinary TV-episode colour. Each panel has ONE strong directional light "
+            "source: figures get a bright RIM LIGHT on the edge facing it and a hard CAST SHADOW on "
+            "the far side; characters are shaded in three to four tones (highlight, base, shadow, "
+            "deep shadow), never one flat fill. Backgrounds are painted plates with depth haze, "
+            "light falling through the air, and a deliberate colour mood per scene. ")
+
+
+def page_parts(chapter, pid, style=None, pale=False, eye="eye_3tomoe", keyframe=False):
     """Interleaved text/image parts for one page: captioned refs, hard constraints, then the page."""
     desc, stage, base_style, refs, tier = page_prompt(chapter, pid)
     B = r'Image \{?\d+\}? is the [A-Z][A-Z ]*REFERENCE'
@@ -125,13 +143,19 @@ def page_parts(chapter, pid, style=None, pale=False, eye="eye_3tomoe"):
         if p.exists():
             parts.append(("text", caps[i] or f"THIS IMAGE IS THE REFERENCE for {stem.replace('_', ' ')}:"))
             parts.append(("image", str(p)))
+    bound = {pathlib.Path(r).stem for r in refs}
+    for word, sheet, cap in PROPS:
+        sp = HERE / "refs" / "images" / f"{sheet}.png"
+        if re.search(word, desc, re.I) and not any(sheet.split("_")[0] in b for b in bound) and sp.exists():
+            parts.append(("text", cap))
+            parts.append(("image", str(sp)))
     ep = HERE / "refs" / "images" / f"{eye}.png"
     if eye and ep.exists() and ("tomoe" in desc or "Sharingan" in desc):
         parts.append(("text", "THIS IMAGE IS THE EYE DESIGN for the ordinary active three-tomoe "
                       "Sharingan: blood-red iris, black pupil, three black comma tomoe:"))
         parts.append(("image", str(ep)))
     head = ("\n=== HARD CONSTRAINTS (these override anything later) ===\n"
-            + BG + (ANTI_PALE if pale else "") + EYE + RTL + LETTER + TAILS + CAST + hoist(desc)
+            + (KEYFRAME if keyframe else "") + BG + (ANTI_PALE if pale else "") + EYE + RTL + LETTER + TAILS + CAST + hoist(desc)
             + "\n")
     lines = re.findall(r'(?:reading|containing only the words|reads?)[:]?\s*"([^"]{1,300})"', body)
     if lines:
