@@ -121,7 +121,8 @@ KEYFRAME = ("RENDER EVERY PANEL AS A CINEMATIC ANIME KEY FRAME — the single be
             "light falling through the air, and a deliberate colour mood per scene. ")
 
 
-def page_parts(chapter, pid, style=None, pale=False, eye="eye_3tomoe", keyframe=False):
+def page_parts(chapter, pid, style=None, pale=False, eye="eye_3tomoe", keyframe=False,
+               style_ref=None):
     """Interleaved text/image parts for one page: captioned refs, hard constraints, then the page."""
     desc, stage, base_style, refs, tier = page_prompt(chapter, pid)
     B = r'Image \{?\d+\}? is the [A-Z][A-Z ]*REFERENCE'
@@ -137,6 +138,12 @@ def page_parts(chapter, pid, style=None, pale=False, eye="eye_3tomoe", keyframe=
               "images. Each caption describes the image IMMEDIATELY AFTER it. These are different "
               "people and must never blend: never give one character another's hair, mask, vest, "
               "headband or facial markings.\n")]
+    if style_ref:   # show the look instead of describing it — style only, never content
+        parts.append(("text", "THIS IMAGE IS THE ART STYLE REFERENCE ONLY. Match its RENDERING: "
+                      "lighting, colour grading, shading depth, atmosphere and painted-background "
+                      "finish. Do NOT copy its characters, panel layout, composition, setting or "
+                      "content — those come only from the page described below:"))
+        parts.append(("image", str(style_ref)))
     for i, r in enumerate(refs):
         stem = pathlib.Path(r).stem
         p = HERE / "refs" / "images" / f"{SINGLE_STATE.get(stem, stem)}.png"
