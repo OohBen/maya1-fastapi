@@ -1,0 +1,42 @@
+{
+ "runs": [
+  {
+   "tag": "p04lab_F_gpt26_flare_high",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 6887,
+    "input_tokens_details": {
+     "image_tokens": 5856,
+     "text_tokens": 1031
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 8300
+   },
+   "cost": 0.094393
+  },
+  {
+   "tag": "p04lab_E_gpt26_sunburst_high",
+   "model": "gpt-image-2.6-sunburst",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 6887,
+    "input_tokens_details": {
+     "image_tokens": 5856,
+     "text_tokens": 1031
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 8300
+   },
+   "cost": 0.094393
+  }
+ ]
+}
