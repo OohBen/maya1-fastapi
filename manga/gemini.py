@@ -42,9 +42,12 @@ RTL = ("READING ORDER IS RIGHT TO LEFT. PANEL 1 is the TOP-RIGHT panel; panel nu
 LETTER = ("LETTERING: every balloon's text is spelled exactly as given and drawn ONCE — no word "
           "printed twice over itself, no ghosting, no dropped words. Every listed balloon appears, "
           "and NO other text is added: never invent dialogue, captions or thoughts. ")
-TAILS = ("BALLOON SHAPE: each speech balloon is a clean opaque white oval with a SOLID BLACK "
-         "OUTLINE; its tail is a SHORT SOLID TRIANGULAR SPIKE that is part of the balloon outline, "
-         "wide where it leaves the balloon and narrowing to a point at the speaker's mouth. ")
+TAILS = ("BALLOON SHAPE: a SPEECH balloon is a clean opaque white oval with a SOLID BLACK OUTLINE; "
+         "its tail is a SHORT SOLID TRIANGULAR SPIKE that is part of the outline, wide where it "
+         "leaves the balloon and narrowing to a point at the speaker's mouth. A THOUGHT balloon "
+         "(any balloon the page calls a thought, or tail-less) is a soft scalloped CLOUD with NO "
+         "spike, trailed by two or three small bubbles toward the thinker — and it is LETTERED and "
+         "MUST APPEAR exactly like speech; never drop a thought because it has no tail. ")
 CAST = ("CAST DISCIPLINE: each named character appears EXACTLY ONCE per panel and is never "
         "duplicated anywhere on the page. Draw exactly the panel count specified. ")
 EYE = ("EYE STATE IS LOAD-BEARING: wherever the page says a character's visible eye holds the "
@@ -75,14 +78,15 @@ BG = ("BACKGROUNDS ARE IN FULL COLOUR: every building, street, sky, wall and int
 def hoist(desc):
     """Pull the load-bearing locks out of the page body so they can be restated up front."""
     keys = ("tomoe", "Sharingan", "Mangeky", "panels.", "PANELS", "ONLY the following",
-            "no other character", "eye is", "eyes are")
+            "no other character", "eye is", "eyes are", "Lighting:", "THOUGHT", "tail-less",
+            "TAIL-LESS")
     out, seen = [], set()
     for sent in re.split(r'(?<=\. )', desc):
         s = sent.strip()
         if 8 < len(s) < 420 and any(k in s for k in keys) and s[:60] not in seen:
             seen.add(s[:60])
             out.append(s)
-    return " ".join(out[:8])
+    return " ".join(out[:10])
 
 
 def page_prompt(chapter, pid):
@@ -102,11 +106,15 @@ def page_prompt(chapter, pid):
 def page_parts(chapter, pid, style=None, pale=False, eye="eye_3tomoe"):
     """Interleaved text/image parts for one page: captioned refs, hard constraints, then the page."""
     desc, stage, base_style, refs, tier = page_prompt(chapter, pid)
-    paras = re.findall(r'(Image \{?\d+\}? is the .*?)(?=Image \{?\d+\}? is the |$)', desc, re.S)
+    B = r'Image \{?\d+\}? is the [A-Z][A-Z ]*REFERENCE'
+    paras = re.findall(rf'({B}.*?(?:white background[^.]*\.|empty of people\.|eye is active\.|(?={B})))',
+                       desc, re.S)
     body = desc
     for p in paras:
         body = body.replace(p, "")
     caps = [re.sub(r'^Image \{?\d+\}? is the ', 'THIS IMAGE IS THE ', p).strip() for p in paras]
+    if len(caps) < len(refs):   # an unterminated last binding: keep its text in the body, label it
+        caps += [None] * (len(refs) - len(caps))
     parts = [("text", "Draw ONE finished manga page, PORTRAIT 9:16. First study these reference "
               "images. Each caption describes the image IMMEDIATELY AFTER it. These are different "
               "people and must never blend: never give one character another's hair, mask, vest, "
@@ -115,7 +123,7 @@ def page_parts(chapter, pid, style=None, pale=False, eye="eye_3tomoe"):
         stem = pathlib.Path(r).stem
         p = HERE / "refs" / "images" / f"{SINGLE_STATE.get(stem, stem)}.png"
         if p.exists():
-            parts.append(("text", caps[i] if i < len(caps) else f"Reference for {stem}:"))
+            parts.append(("text", caps[i] or f"THIS IMAGE IS THE REFERENCE for {stem.replace('_', ' ')}:"))
             parts.append(("image", str(p)))
     ep = HERE / "refs" / "images" / f"{eye}.png"
     if eye and ep.exists() and ("tomoe" in desc or "Sharingan" in desc):
@@ -124,7 +132,18 @@ def page_parts(chapter, pid, style=None, pale=False, eye="eye_3tomoe"):
         parts.append(("image", str(ep)))
     head = ("\n=== HARD CONSTRAINTS (these override anything later) ===\n"
             + BG + (ANTI_PALE if pale else "") + EYE + RTL + LETTER + TAILS + CAST + hoist(desc)
-            + "\n=== NOW DRAW THE PAGE ===\n")
+            + "\n")
+    lines = re.findall(r'(?:reading|containing only the words|reads?)[:]?\s*"([^"]{1,300})"', body)
+    if lines:
+        head += ("EXACT TEXT MANIFEST — the ONLY words that may appear anywhere on this page are these "
+                 f"{len(lines)} lines, lettered verbatim in capitals, each exactly once. Do not "
+                 "paraphrase, translate, shorten, extend or invent ANY other words, captions, "
+                 "thoughts or sound effects:\n" + "\n".join(f'  {i+1}. "{t}"' for i, t in enumerate(lines))
+                 + "\n")
+    light = re.findall(r'Lighting:[^.]*\.', body)
+    if light:   # time of day stated once, near the top, so a line of dialogue can't override it
+        head += "TIME OF DAY AND LIGHT FOR THIS PAGE: " + light[0] + "\n"
+    head += "=== NOW DRAW THE PAGE ===\n"
     parts.append(("text", head + body + " " + stage + " " + (style or STRUCTURE)))
     return parts, tier
 
