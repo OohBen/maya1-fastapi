@@ -213,14 +213,18 @@ def spent():
     return sum(r["cost"] or 0 for r in json.loads(LOG.read_text())["runs"])
 
 
-def generate(parts, tag="untagged", aspect="9:16", size="2K", tries=4, timeout=900):
+def generate(parts, tag="untagged", aspect="9:16", size="2K", tries=4, timeout=900,
+             thinking=None, model=None):
     """parts: [("text", str) | ("image", path)] in reading order. Returns (png_bytes, usage)."""
     body = {"contents": [{"parts": [{"text": v} if k == "text" else _img_part(v) for k, v in parts]}],
             "generationConfig": {"responseModalities": ["IMAGE"],
                                  "imageConfig": {"aspectRatio": aspect, "imageSize": size}}}
+    if thinking:   # "minimal" | "medium" (default) | "high" — verified: high ~4x the thinking tokens
+        body["generationConfig"]["thinkingConfig"] = {"thinkingLevel": thinking}
+    url = URL if not model else f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     t0 = time.time()
     for attempt in range(1, tries + 1):
-        r = requests.post(URL, params={"key": KEY}, json=body, timeout=timeout)
+        r = requests.post(url, params={"key": KEY}, json=body, timeout=timeout)
         if r.status_code == 200:
             d = r.json()
             cand = (d.get("candidates") or [{}])[0]

@@ -1079,6 +1079,125 @@
     "serviceTier": "standard"
    },
    "cost": 0.1235745
+  },
+  {
+   "tag": "p04lab_D_narr_NBpro",
+   "usage": {
+    "promptTokenCount": 2581,
+    "candidatesTokenCount": 1857,
+    "totalTokenCount": 5155,
+    "cachedContentTokenCount": 492,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1033
+     },
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1548
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 197
+     },
+     {
+      "modality": "IMAGE",
+      "tokenCount": 295
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1120
+     }
+    ],
+    "thoughtsTokenCount": 717,
+    "serviceTier": "standard"
+   },
+   "cost": 0.042849
+  },
+  {
+   "tag": "p04lab_B_narr_medium",
+   "usage": {
+    "promptTokenCount": 7753,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 12461,
+    "promptTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 6720
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 1033
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1680
+     }
+    ],
+    "thoughtsTokenCount": 3028,
+    "serviceTier": "standard"
+   },
+   "cost": 0.0847395
+  },
+  {
+   "tag": "p04lab_C_narr_high",
+   "usage": {
+    "promptTokenCount": 7753,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 19943,
+    "promptTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 6720
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 1033
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1680
+     }
+    ],
+    "thoughtsTokenCount": 10510,
+    "serviceTier": "standard"
+   },
+   "cost": 0.1408545
+  },
+  {
+   "tag": "p04lab_A_current_high",
+   "usage": {
+    "promptTokenCount": 12874,
+    "candidatesTokenCount": 1680,
+    "totalTokenCount": 28564,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5034
+     },
+     {
+      "modality": "IMAGE",
+      "tokenCount": 7840
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "IMAGE",
+      "tokenCount": 1680
+     }
+    ],
+    "thoughtsTokenCount": 14010,
+    "serviceTier": "standard"
+   },
+   "cost": 0.174786
   }
  ]
 }
