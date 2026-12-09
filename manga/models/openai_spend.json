@@ -37,6 +37,196 @@
     "total_tokens": 8300
    },
    "cost": 0.094393
+  },
+  {
+   "tag": "sheet_naruto_v6_flare",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 2014,
+    "input_tokens_details": {
+     "image_tokens": 1728,
+     "text_tokens": 286
+    },
+    "output_tokens": 1353,
+    "output_tokens_details": {
+     "image_tokens": 1353,
+     "text_tokens": 0
+    },
+    "total_tokens": 3367
+   },
+   "cost": 0.055844000000000005
+  },
+  {
+   "tag": "sheet_kakashi_flare",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 1250,
+    "input_tokens_details": {
+     "image_tokens": 1024,
+     "text_tokens": 226
+    },
+    "output_tokens": 1353,
+    "output_tokens_details": {
+     "image_tokens": 1353,
+     "text_tokens": 0
+    },
+    "total_tokens": 2603
+   },
+   "cost": 0.049912
+  },
+  {
+   "tag": "sheet_zetsu_flare",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 1248,
+    "input_tokens_details": {
+     "image_tokens": 1024,
+     "text_tokens": 224
+    },
+    "output_tokens": 1353,
+    "output_tokens_details": {
+     "image_tokens": 1353,
+     "text_tokens": 0
+    },
+    "total_tokens": 2601
+   },
+   "cost": 0.049902
+  },
+  {
+   "tag": "sheet_env_monument_flare",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 887,
+    "input_tokens_details": {
+     "image_tokens": 704,
+     "text_tokens": 183
+    },
+    "output_tokens": 1353,
+    "output_tokens_details": {
+     "image_tokens": 1353,
+     "text_tokens": 0
+    },
+    "total_tokens": 2240
+   },
+   "cost": 0.047137
+  },
+  {
+   "tag": "sheet_medicine_bottle_flare",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 124,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 124
+    },
+    "output_tokens": 1353,
+    "output_tokens_details": {
+     "image_tokens": 1353,
+     "text_tokens": 0
+    },
+    "total_tokens": 1477
+   },
+   "cost": 0.041210000000000004
+  },
+  {
+   "tag": "sheet_naruto_v6_sunburst",
+   "model": "gpt-image-2.6-sunburst",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 2014,
+    "input_tokens_details": {
+     "image_tokens": 1728,
+     "text_tokens": 286
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 3386
+   },
+   "cost": 0.056414000000000006
+  },
+  {
+   "tag": "sheet_kakashi_sunburst",
+   "model": "gpt-image-2.6-sunburst",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 1250,
+    "input_tokens_details": {
+     "image_tokens": 1024,
+     "text_tokens": 226
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 2622
+   },
+   "cost": 0.050482
+  },
+  {
+   "tag": "sheet_zetsu_sunburst",
+   "model": "gpt-image-2.6-sunburst",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 1248,
+    "input_tokens_details": {
+     "image_tokens": 1024,
+     "text_tokens": 224
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 2620
+   },
+   "cost": 0.050472
+  },
+  {
+   "tag": "sheet_env_monument_sunburst",
+   "model": "gpt-image-2.6-sunburst",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 887,
+    "input_tokens_details": {
+     "image_tokens": 704,
+     "text_tokens": 183
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 2259
+   },
+   "cost": 0.047707
+  },
+  {
+   "tag": "sheet_medicine_bottle_sunburst",
+   "model": "gpt-image-2.6-sunburst",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 124,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 124
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1496
+   },
+   "cost": 0.041780000000000005
   }
  ]
 }
