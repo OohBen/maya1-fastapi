@@ -16,12 +16,11 @@ import openai_img as oi  # noqa: E402
 R = HERE / "refs" / "images"
 REFS = {
     "naruto_v6": (R / "naruto_v6.png",
-                  "THE BLOND YOUNG MAN, Naruto: long straight blond hair covering his right eye, plain "
-                  "blue left eye, plain black long-sleeved shirt with a small red spiral, bare hands, "
+                  "THE BLOND YOUNG MAN, Naruto: long straight blond hair; his long blond bang hides his LEFT eye — when he faces the viewer the hidden eye is on the VIEWER'S RIGHT and his one visible eye, plain blue, is on the viewer's left; in a profile facing the viewer's left we see the hair-covered side of his face; plain black long-sleeved shirt with a small red spiral, bare hands, "
                   "no headband"),
     "kakashi": (R / "kakashi_v6.png",
                 "THE MASKED SILVER-HAIRED MAN, Kakashi: spiky silver hair, dark cloth mask, forehead "
-                "protector slanted over his left eye, green flak vest"),
+                "protector slanted over his left eye, his one visible eye DARK GREY, green flak vest"),
     "zetsu": (R / "zetsu_v6.png",
               "THE PLANT CREATURE, Zetsu: split down the middle, WHITE half on the viewer's LEFT and "
               "BLACK half on the viewer's RIGHT when seen from the front, green leaf shell around the "

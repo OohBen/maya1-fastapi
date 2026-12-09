@@ -569,6 +569,196 @@
     "total_tokens": 5117
    },
    "cost": 0.077996
+  },
+  {
+   "tag": "v6ch01p02",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3404,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1292
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5247
+   },
+   "cost": 0.078646
+  },
+  {
+   "tag": "v6ch01p10",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3398,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1286
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5241
+   },
+   "cost": 0.07861599999999999
+  },
+  {
+   "tag": "v6ch01p07",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3384,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1272
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5227
+   },
+   "cost": 0.078546
+  },
+  {
+   "tag": "v6ch01p05",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3301,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1189
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5144
+   },
+   "cost": 0.078131
+  },
+  {
+   "tag": "v6ch01p04",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3332,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1220
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5175
+   },
+   "cost": 0.078286
+  },
+  {
+   "tag": "v6ch01p12",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3400,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1288
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5243
+   },
+   "cost": 0.078626
+  },
+  {
+   "tag": "v6ch01p14",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3521,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1409
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5364
+   },
+   "cost": 0.079231
+  },
+  {
+   "tag": "v6ch01p13",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 4124,
+    "input_tokens_details": {
+     "image_tokens": 2816,
+     "text_tokens": 1308
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5967
+   },
+   "cost": 0.084358
+  },
+  {
+   "tag": "v6ch01p05",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3300,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1188
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5143
+   },
+   "cost": 0.078126
+  },
+  {
+   "tag": "v6ch01p07",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3400,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1288
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5243
+   },
+   "cost": 0.078626
   }
  ]
 }

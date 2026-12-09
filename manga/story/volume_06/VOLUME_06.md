@@ -183,6 +183,14 @@ Full list with citations in `SOURCE_TRUTH.md`, "Exclusions."
 
 ## Hard locks
 
+- **Which eye the bang covers — read this before any draft's wording.** Every page drawn since
+  Volume 4 hides the eye on the **viewer's right** when Naruto faces us: the bang covers his **left**
+  eye and his one visible eye is on the viewer's left. The drafts (and older specs) say "right bang
+  covers his right eye; the visible eye is his left" — that wording is wrong against five volumes of
+  art and must NOT be copied into a prompt. When writing page prompts, state it relative to the
+  viewer: hidden eye on the viewer's right in a front view; a left-facing profile shows the
+  hair-covered side. (Danzō's missing RIGHT eye is unrelated and unchanged.)
+
 - **The seam is exact.** Volume 6 opens on the day of the dinner Volume 5 anticipated. Do not restage
   or re-summarise any part of ch16.
 - **Zetsu, not Naruto, rescued Yugao and Karin** — wearing Naruto's form. Yugao thanks Naruto for it.

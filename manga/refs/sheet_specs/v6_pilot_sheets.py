@@ -8,7 +8,7 @@ SHEETS = {
   "sheet: FRONT view, THREE-QUARTER view and BACK view standing side by side, full body, plus a large "
   "HEAD CLOSE-UP at the right showing his face. He is a lean sixteen-year-old young man, about six and a "
   "half heads tall, long-limbed. Long, heavy, straight BLOND hair falling past his jaw to his shoulders; "
-  "a long bang covers his RIGHT eye completely. His visible LEFT eye is PLAIN BLUE with a round black "
+  "a long bang covers his LEFT eye completely — on the VIEWER'S RIGHT in the front view. His one visible eye is PLAIN BLUE with a round black "
   "pupil, exactly like image 2. Faint whisker marks on his cheeks. Calm, closed, level expression. He "
   "wears a fitted black long-sleeved high-necked shirt with one small red spiral on the chest, black "
   "trousers and black open-toed shinobi sandals. His HANDS ARE BARE — no gloves — and he wears NO "

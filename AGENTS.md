@@ -129,6 +129,10 @@ Every one of these came from an observed failure. `manga/PIPELINE.md` has the fu
 - **The canon design fights back.** `prompts.ALT` is attached to both Naruto bindings — the
   familiar orange, spiky-haired, grinning version is one of the most-drawn figures in training
   data and reasserts itself wherever his description is short.
+- **State left/right relative to the viewer, never the character.** "His right eye" flips meaning
+  every time the camera moves, and five volumes of specs said the bang covers Naruto's right eye while
+  every render hid the eye on the viewer's right. Write "the hidden eye is on the VIEWER'S RIGHT when
+  he faces us". The same applies to Zetsu's split and to which hand holds what.
 - **Never pair `low` with 2160×3840.** Soft, smeary, coarse halftone. See TIER_REPORT finding 4.
 - **An unbound name is a silently substituted character.** A name that appears only in prose, with
   no `Image {i}` binding and no sheet in `refs/images/`, gets drawn as whatever the model
