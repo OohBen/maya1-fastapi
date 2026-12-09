@@ -227,6 +227,348 @@
     "total_tokens": 1496
    },
    "cost": 0.041780000000000005
+  },
+  {
+   "tag": "v6ch01p01_flare",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 2438,
+    "input_tokens_details": {
+     "image_tokens": 1408,
+     "text_tokens": 1030
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 4281
+   },
+   "cost": 0.07170399999999999
+  },
+  {
+   "tag": "v6ch01p03_flare",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3181,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1069
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5024
+   },
+   "cost": 0.07753099999999999
+  },
+  {
+   "tag": "v6ch01p04_flare",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3118,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1006
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 4961
+   },
+   "cost": 0.07721599999999999
+  },
+  {
+   "tag": "v6ch01p02_flare",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3216,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1104
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5059
+   },
+   "cost": 0.077706
+  },
+  {
+   "tag": "v6ch01p03_sunburst",
+   "model": "gpt-image-2.6-sunburst",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3181,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1069
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5024
+   },
+   "cost": 0.07753099999999999
+  },
+  {
+   "tag": "v6ch01p01_sunburst",
+   "model": "gpt-image-2.6-sunburst",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 2438,
+    "input_tokens_details": {
+     "image_tokens": 1408,
+     "text_tokens": 1030
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 4281
+   },
+   "cost": 0.07170399999999999
+  },
+  {
+   "tag": "v6ch01p04_sunburst",
+   "model": "gpt-image-2.6-sunburst",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3118,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1006
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 4961
+   },
+   "cost": 0.07721599999999999
+  },
+  {
+   "tag": "v6ch01p02_sunburst",
+   "model": "gpt-image-2.6-sunburst",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3216,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1104
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5059
+   },
+   "cost": 0.077706
+  },
+  {
+   "tag": "v6ch01p08",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3118,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1006
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 4961
+   },
+   "cost": 0.07721599999999999
+  },
+  {
+   "tag": "v6ch01p07",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3194,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1082
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5037
+   },
+   "cost": 0.077596
+  },
+  {
+   "tag": "v6ch01p06",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3101,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 989
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 4944
+   },
+   "cost": 0.077131
+  },
+  {
+   "tag": "v6ch01p05",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3103,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 991
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 4946
+   },
+   "cost": 0.077141
+  },
+  {
+   "tag": "v6ch01p09",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3142,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1030
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 4985
+   },
+   "cost": 0.07733599999999999
+  },
+  {
+   "tag": "v6ch01p11",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3269,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1157
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5112
+   },
+   "cost": 0.077971
+  },
+  {
+   "tag": "v6ch01p10",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3223,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1111
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5066
+   },
+   "cost": 0.077741
+  },
+  {
+   "tag": "v6ch01p12",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3195,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1083
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5038
+   },
+   "cost": 0.077601
+  },
+  {
+   "tag": "v6ch01p13",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3953,
+    "input_tokens_details": {
+     "image_tokens": 2816,
+     "text_tokens": 1137
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5796
+   },
+   "cost": 0.083503
+  },
+  {
+   "tag": "v6ch01p14",
+   "model": "gpt-image-2.6-flare",
+   "quality": "high",
+   "usage": {
+    "input_tokens": 3274,
+    "input_tokens_details": {
+     "image_tokens": 2112,
+     "text_tokens": 1162
+    },
+    "output_tokens": 1843,
+    "output_tokens_details": {
+     "image_tokens": 1843,
+     "text_tokens": 0
+    },
+    "total_tokens": 5117
+   },
+   "cost": 0.077996
   }
  ]
 }
